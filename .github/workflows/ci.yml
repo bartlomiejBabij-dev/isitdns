@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        go: [stable]
+        include:
+          - os: ubuntu-latest
+            go: "1.22" # the oldest version go.mod allows
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: ${{ matrix.go }}
+          cache: false # there are no dependencies to cache
+      - run: go vet ./...
+      - run: go test ./...
+      - name: Try it on the real internet
+        shell: bash
+        run: |
+          go build -o isitdns.exe .
+          ./isitdns.exe --wait 1m github.com
+          code=0; ./isitdns.exe gihtub.invalid || code=$?
+          test $code = 53
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - run: test -z "$(gofmt -l .)" || { gofmt -d .; exit 1; }
+      - run: go test -race ./...
+      - run: shellcheck install.sh
+      - name: Try the installer
+        run: |
+          make dist PLATFORMS=linux/amd64
+          MIRROR=file://$PWD/dist BIN_DIR=$HOME/bin sh install.sh
+      - run: docker build --tag isitdns . && docker run --rm isitdns --version

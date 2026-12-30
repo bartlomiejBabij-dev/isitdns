@@ -1,0 +1,24 @@
+name: It blames the wrong thing
+description: The answer is wrong, or the advice doesn't help
+labels: [bug]
+body:
+  - type: textarea
+    id: report
+    attributes:
+      label: What does isitdns -v say?
+      description: Replace names and addresses that are not public.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: truth
+    attributes:
+      label: What was it really?
+      description: If you don't know yet, tell us why the answer can't be right.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: macOS 15 with the company VPN, isitdns 0.1.0

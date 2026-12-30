@@ -1,0 +1,16 @@
+# Builds
+/isitdns
+/isitdns.exe
+/dist/
+
+# Leftovers of go test
+*.test
+*.out
+*.prof
+
+# Editors and systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 708 510" width="708" height="510" role="img" aria-label="isitdns in a terminal">
+<style>
+text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;fill:#d1d7e0;white-space:pre}
+.b{font-weight:bold;fill:#fff}.d{fill:#8b949e}.r{font-weight:bold;fill:#ff7b72}.g{font-weight:bold;fill:#56d364}.y{font-weight:bold;fill:#e3b341}
+.bg{fill:#0d1117}.cursor{fill:#d1d7e0}
+.s1{opacity:1;animation:s1 24.2s step-end infinite}@keyframes s1{0%{opacity:0}0.00%{opacity:1}50.31%{opacity:0}}
+.s2{transform:translateY(-95.0px);animation:s2 24.2s infinite}@keyframes s2{0%,17.32%{transform:none;animation-timing-function:steps(1)}17.36%,100%{transform:translateY(-95.0px)}}
+.s3{transform:translateX(218.4px);animation:s3 24.2s infinite}@keyframes s3{0%,3.30%{transform:none;animation-timing-function:steps(26)}8.70%,100%{transform:translateX(218.4px)}}
+.s4{opacity:0;animation:s4 24.2s step-end infinite}@keyframes s4{0%{opacity:0}0.00%{opacity:1}10.72%{opacity:0}}
+.s5{opacity:1;animation:s5 24.2s step-end infinite}@keyframes s5{0%{opacity:0}10.72%{opacity:1}50.31%{opacity:0}}
+.s6{opacity:1;animation:s6 24.2s step-end infinite}@keyframes s6{0%{opacity:0}17.32%{opacity:1}50.31%{opacity:0}}
+.s7{opacity:0;animation:s7 24.2s step-end infinite}@keyframes s7{0%{opacity:0}50.31%{opacity:1}100.00%{opacity:0}}
+.s8{transform:translateY(-0.0px);animation:s8 24.2s infinite}@keyframes s8{0%,67.01%{transform:none;animation-timing-function:steps(1)}67.05%,100%{transform:translateY(-0.0px)}}
+.s9{transform:translateX(193.2px);animation:s9 24.2s infinite}@keyframes s9{0%,53.61%{transform:none;animation-timing-function:steps(23)}58.39%,100%{transform:translateX(193.2px)}}
+.s10{opacity:0;animation:s10 24.2s step-end infinite}@keyframes s10{0%{opacity:0}50.31%{opacity:1}60.41%{opacity:0}}
+.s11{opacity:1;animation:s11 24.2s step-end infinite}@keyframes s11{0%{opacity:0}60.41%{opacity:1}100.00%{opacity:0}}
+.s12{opacity:1;animation:s12 24.2s step-end infinite}@keyframes s12{0%{opacity:0}67.01%{opacity:1}100.00%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="707" height="509" rx="9" stroke="#3d444d"/>
+<circle cx="20" cy="20" r="6" fill="#ff5f57"/><circle cx="40" cy="20" r="6" fill="#febc2e"/><circle cx="60" cy="20" r="6" fill="#28c840"/>
+<clipPath id="screen"><rect x="1" y="44" width="706" height="460"/></clipPath>
+<g clip-path="url(#screen)">
+<g class="s1"><g class="s2">
+<text x="18.0" y="58" class="d">$</text>
+<text x="34.8" y="58" textLength="218.4" class="b">npm install 2&gt;&amp;1 | isitdns</text>
+<g class="s3"><rect class="bg" x="34.8" y="44.0" width="800" height="18"/><rect class="s4 cursor" x="34.8" y="44.0" width="8" height="17"/></g>
+<g class="s5">
+<text x="18.0" y="77" textLength="201.6">npm error code ENOTFOUND</text>
+<text x="18.0" y="96" textLength="243.6">npm error syscall getaddrinfo</text>
+<text x="18.0" y="115" textLength="210.0">npm error errno ENOTFOUND</text>
+<text x="18.0" y="134" textLength="672.0">npm error network request to https://npm.acme.internal/left-pad failed, reason: </text>
+<text x="18.0" y="153" textLength="327.6">getaddrinfo ENOTFOUND npm.acme.internal</text>
+<text x="18.0" y="172" textLength="571.2">npm error network This is a problem related to network connectivity.</text>
+<text x="18.0" y="191" textLength="672.0">npm error network In most cases you are behind a proxy or have bad network setti</text>
+<text x="18.0" y="210" textLength="33.6">ngs.</text>
+<text x="18.0" y="229" textLength="142.8">npm error network</text>
+<text x="18.0" y="248" textLength="588.0">npm error network If you are behind a proxy, please make sure that the</text>
+<text x="18.0" y="267" textLength="411.6">npm error network &#39;proxy&#39; config is set properly.</text>
+<text x="446.4" y="267" textLength="184.8">See: &#39;npm help config&#39;</text>
+</g><g class="s6">
+<text x="34.8" y="305" textLength="285.6" class="b">https://npm.acme.internal/left-pad</text>
+<text x="34.8" y="343" class="r">✗</text>
+<text x="60.0" y="343" textLength="25.2">DNS</text>
+<text x="118.8" y="343" textLength="100.8">no such name</text>
+<text x="547.2" y="343" textLength="33.6" class="d">4 ms</text>
+<text x="118.8" y="362" textLength="92.4" class="d">192.168.1.1</text>
+<text x="228.0" y="362" textLength="42.0" class="d">yours</text>
+<text x="286.8" y="362" textLength="100.8" class="d">no such name</text>
+<text x="547.2" y="362" textLength="33.6" class="d">4 ms</text>
+<text x="34.8" y="381" class="d">·</text>
+<text x="60.0" y="381" textLength="25.2">TCP</text>
+<text x="118.8" y="381" textLength="92.4" class="d">not checked</text>
+<text x="34.8" y="400" class="d">·</text>
+<text x="60.0" y="400" textLength="25.2">TLS</text>
+<text x="118.8" y="400" textLength="92.4" class="d">not checked</text>
+<text x="34.8" y="419" class="d">·</text>
+<text x="60.0" y="419" textLength="33.6">HTTP</text>
+<text x="118.8" y="419" textLength="92.4" class="d">not checked</text>
+<text x="34.8" y="457" textLength="84.0" class="b">It&#39;s DNS. </text>
+<text x="118.8" y="457" textLength="394.8" class="r">This name only exists inside a private network.</text>
+<text x="34.8" y="495" textLength="630.0">Public DNS has no .internal names, and your DNS server 192.168.1.1 does not</text>
+<text x="34.8" y="514" textLength="117.6">know this one.</text>
+<text x="34.8" y="552" textLength="25.2" class="b">Who</text>
+<text x="85.2" y="552" textLength="235.2">your network, not the server</text>
+<text x="34.8" y="571" textLength="25.2" class="b">Fix</text>
+<text x="85.2" y="571" textLength="394.8">connect to the VPN or the network it belongs to</text>
+<text x="85.2" y="590" textLength="176.4">or check the spelling</text>
+</g></g></g>
+<g class="s7"><g class="s8">
+<text x="18.0" y="58" class="d">$</text>
+<text x="34.8" y="58" textLength="193.2" class="b">git push 2&gt;&amp;1 | isitdns</text>
+<g class="s9"><rect class="bg" x="34.8" y="44.0" width="800" height="18"/><rect class="s10 cursor" x="34.8" y="44.0" width="8" height="17"/></g>
+<g class="s11">
+<text x="18.0" y="77" textLength="512.4">ssh: connect to host github.com port 22: Connection timed out</text>
+<text x="18.0" y="96" textLength="378.0">fatal: Could not read from remote repository.</text>
+<text x="18.0" y="134" textLength="428.4">Please make sure you have the correct access rights</text>
+<text x="18.0" y="153" textLength="218.4">and the repository exists.</text>
+</g><g class="s12">
+<text x="34.8" y="191" textLength="109.2" class="b">github.com:22</text>
+<text x="34.8" y="229" class="g">✓</text>
+<text x="60.0" y="229" textLength="25.2">DNS</text>
+<text x="118.8" y="229" textLength="100.8">140.82.121.4</text>
+<text x="547.2" y="229" textLength="33.6" class="d">5 ms</text>
+<text x="34.8" y="248" class="r">✗</text>
+<text x="60.0" y="248" textLength="25.2">TCP</text>
+<text x="118.8" y="248" textLength="168.0">no answer on port 22</text>
+<text x="538.8" y="248" textLength="42.0" class="d">1.0 s</text>
+<text x="34.8" y="286" textLength="117.6" class="b">It&#39;s not DNS. </text>
+<text x="152.4" y="286" textLength="201.6" class="r">Your network blocks SSH.</text>
+<text x="34.8" y="324" textLength="621.6">github.com accepts SSH from anywhere, but nothing gets through to its port</text>
+<text x="34.8" y="343" textLength="630.0">22 from here. Companies and hotels often block it. It takes SSH on port 443</text>
+<text x="34.8" y="362" textLength="226.8">as well, at ssh.github.com.</text>
+<text x="34.8" y="400" textLength="25.2" class="b">Who</text>
+<text x="85.2" y="400" textLength="235.2">your network, not the server</text>
+<text x="34.8" y="419" textLength="25.2" class="b">Fix</text>
+<text x="85.2" y="419" textLength="571.2">in ~/.ssh/config: Host github.com, Hostname ssh.github.com, Port 443</text>
+<text x="85.2" y="438" textLength="378.0">or use the https:// address of the repository</text>
+</g></g></g>
+</g>
+</svg>

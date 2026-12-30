@@ -1,0 +1,24 @@
+name: It doesn't understand an error message
+description: Some program can't connect, and isitdns doesn't find the host in its output
+labels: [enhancement]
+body:
+  - type: input
+    id: program
+    attributes:
+      label: Which program prints it?
+      placeholder: terraform 1.9
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: The message, exactly as printed
+      description: Replace names, addresses and passwords that are not public.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Which host and port is it about?
+      placeholder: registry.example.com:443
