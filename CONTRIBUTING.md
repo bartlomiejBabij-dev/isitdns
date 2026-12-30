@@ -54,4 +54,4 @@ Add a section to `CHANGELOG.md`, then:
 git tag v1.2.3 && git push origin v1.2.3
 ```
 
-GitHub Actions tests, builds and publishes it, with that section as the release notes.
+Or publish a release with a new tag on GitHub. Either way GitHub Actions tests and builds it, attaches the files and takes that section as the release notes.

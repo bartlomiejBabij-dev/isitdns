@@ -1,4 +1,5 @@
-# Publishes a release for every version tag:
+# Builds a release for every version tag. Push one, or publish a release with a
+# new tag on GitHub:
 #
 #   git tag v1.2.3 && git push origin v1.2.3
 name: Release
@@ -25,6 +26,13 @@ jobs:
         run: |
           awk -v version="${GITHUB_REF_NAME#v}" '/^## / { found = $2 == version; next } found' CHANGELOG.md > notes.md
           grep -q . notes.md || { echo "CHANGELOG.md has no section for ${GITHUB_REF_NAME#v}"; exit 1; }
-      - run: gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "$GITHUB_REF_NAME" --notes-file notes.md
+      - name: Publish it, or complete a release that was made in the browser
+        run: |
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/* --clobber
+            gh release edit "$GITHUB_REF_NAME" --notes-file notes.md
+          else
+            gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "$GITHUB_REF_NAME" --notes-file notes.md
+          fi
         env:
           GH_TOKEN: ${{ github.token }}
